@@ -1,0 +1,6 @@
+field,correct,incorrect,total,accuracy,accuracy_percentage,expected_present,predicted_present,true_positives,false_positives,false_negatives,incorrect_values,precision,recall,f1_score,has_positive_examples
+requirement,30,0,30,1.0,100.0,21,21,21,0,0,0,1.0,1.0,1.0,True
+budget,30,0,30,1.0,100.0,15,15,15,0,0,0,1.0,1.0,1.0,True
+timeline,30,0,30,1.0,100.0,13,13,13,0,0,0,1.0,1.0,1.0,True
+decision_maker,30,0,30,1.0,100.0,12,12,12,0,0,0,1.0,1.0,1.0,True
+location,30,0,30,1.0,100.0,0,0,0,0,0,0,0.0,0.0,0.0,False

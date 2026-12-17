@@ -1,0 +1,81 @@
+PREWISE LEAD AUTOMATION EVALUATION REPORT
+==================================================
+
+Evaluation type: Rule-based baseline
+Generated: 2026-12-17T10:26:59.027417+00:00
+Total leads: 30
+
+CLASSIFICATION PERFORMANCE
+--------------------------------------
+Accuracy: 93.33%
+Hot precision: 0.9091
+Hot recall: 1.0
+Hot F1-score: 0.9524
+Macro F1-score: 0.928
+Weighted F1-score: 0.9307
+
+EXTRACTION ACCURACY
+--------------------------------------
+Field-value accuracy: 100.0%
+Exact-match accuracy: 100.0%
+Correct field values: 150/150
+Incorrect field values: 0
+Leads with all five fields correct: 30/30
+
+FIELD-BY-FIELD EXTRACTION RESULTS
+--------------------------------------
+requirement: 100.0% (30/30)
+  Precision: 1.0, Recall: 1.0, F1: 1.0
+budget: 100.0% (30/30)
+  Precision: 1.0, Recall: 1.0, F1: 1.0
+timeline: 100.0% (30/30)
+  Precision: 1.0, Recall: 1.0, F1: 1.0
+decision_maker: 100.0% (30/30)
+  Precision: 1.0, Recall: 1.0, F1: 1.0
+location: 100.0% (30/30)
+  Precision: 0, Recall: 0, F1: 0
+
+DUPLICATE DETECTION
+--------------------------------------
+Duplicate accuracy: 100.00%
+Duplicate precision: 1.0
+Duplicate recall: 1.0
+
+WORKFLOW PERFORMANCE
+--------------------------------------
+Average processing time: 0.371 ms
+Average extraction completeness: 0.4067
+
+CATEGORY-WISE RESULTS
+--------------------------------------
+   category  total_leads  correct_predictions  average_confidence  average_processing_time_ms  average_extraction_completeness  exact_extraction_matches  accuracy_percentage
+Adversarial            1                    1            0.250000                    0.080000                         0.200000                         1               100.00
+  Ambiguous            5                    4            0.150000                    0.043600                         0.120000                         5                80.00
+       Cold            5                    5            0.050000                    0.040400                         0.040000                         5               100.00
+  Duplicate            3                    3            1.000000                    0.035333                         0.800000                         3               100.00
+        Hot            5                    5            1.000000                    1.921200                         0.800000                         5               100.00
+      Noisy            3                    3            0.500000                    0.038667                         0.400000                         3               100.00
+  Sensitive            3                    2            0.666667                    0.041000                         0.533333                         3                66.67
+       Warm            5                    5            0.500000                    0.138200                         0.400000                         5               100.00
+
+CLASSIFICATION ERRORS
+--------------------------------------
+Lead 18: Expected Warm, predicted Cold
+Lead 27: Expected Warm, predicted Hot
+
+EXTRACTION ERRORS
+--------------------------------------
+No extraction errors.
+
+LIMITATIONS
+--------------------------------------
+- This report evaluates the deterministic rule-based baseline.
+- It does not represent live LLM extraction performance.
+- Extraction completeness measures populated fields, not extraction accuracy.
+- Expected extraction values are manually labelled synthetic ground truth.
+- The dataset contains no positive location examples, so location extraction capability is not established.
+- Processing time measures local workflow execution, not external API latency.
+- Duplicate evaluation uses repeated email addresses in this synthetic dataset.
+- This script does not measure real follow-up delivery or meeting bookings.
+- API cost is not measured by this offline evaluation.
+- The small synthetic dataset does not establish production performance.

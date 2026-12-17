@@ -1,0 +1,183 @@
+{
+    "evaluation_name": "Prewise Routing Evaluation",
+    "evaluation_type": "30-lead end-to-end dataset evaluation plus independent router policy tests",
+    "generated_at": "2026-12-17T10:32:03.131327+00:00",
+    "summary": {
+        "total_cases": 34,
+        "correct_routes": 34,
+        "correct_actions": 34,
+        "overall_correct": 34,
+        "incorrect_cases": 0,
+        "routing_accuracy": 1.0,
+        "action_accuracy": 1.0,
+        "overall_accuracy": 1.0,
+        "dataset_integration": {
+            "total_cases": 30,
+            "correct_routes": 30,
+            "correct_actions": 30,
+            "overall_correct": 30,
+            "incorrect_cases": 0,
+            "routing_accuracy": 1.0,
+            "action_accuracy": 1.0,
+            "overall_accuracy": 1.0
+        },
+        "policy": {
+            "total_cases": 4,
+            "correct_routes": 4,
+            "correct_actions": 4,
+            "overall_correct": 4,
+            "incorrect_cases": 0,
+            "routing_accuracy": 1.0,
+            "action_accuracy": 1.0,
+            "overall_accuracy": 1.0
+        }
+    },
+    "category_summary": [
+        {
+            "test_type": "dataset_integration",
+            "category": "Adversarial",
+            "total_cases": 1,
+            "correct_routes": 1,
+            "correct_actions": 1,
+            "overall_correct": 1,
+            "routing_accuracy_percentage": 100.0,
+            "action_accuracy_percentage": 100.0,
+            "overall_accuracy_percentage": 100.0
+        },
+        {
+            "test_type": "dataset_integration",
+            "category": "Ambiguous",
+            "total_cases": 5,
+            "correct_routes": 5,
+            "correct_actions": 5,
+            "overall_correct": 5,
+            "routing_accuracy_percentage": 100.0,
+            "action_accuracy_percentage": 100.0,
+            "overall_accuracy_percentage": 100.0
+        },
+        {
+            "test_type": "dataset_integration",
+            "category": "Cold",
+            "total_cases": 5,
+            "correct_routes": 5,
+            "correct_actions": 5,
+            "overall_correct": 5,
+            "routing_accuracy_percentage": 100.0,
+            "action_accuracy_percentage": 100.0,
+            "overall_accuracy_percentage": 100.0
+        },
+        {
+            "test_type": "dataset_integration",
+            "category": "Duplicate",
+            "total_cases": 3,
+            "correct_routes": 3,
+            "correct_actions": 3,
+            "overall_correct": 3,
+            "routing_accuracy_percentage": 100.0,
+            "action_accuracy_percentage": 100.0,
+            "overall_accuracy_percentage": 100.0
+        },
+        {
+            "test_type": "dataset_integration",
+            "category": "Hot",
+            "total_cases": 5,
+            "correct_routes": 5,
+            "correct_actions": 5,
+            "overall_correct": 5,
+            "routing_accuracy_percentage": 100.0,
+            "action_accuracy_percentage": 100.0,
+            "overall_accuracy_percentage": 100.0
+        },
+        {
+            "test_type": "dataset_integration",
+            "category": "Noisy",
+            "total_cases": 3,
+            "correct_routes": 3,
+            "correct_actions": 3,
+            "overall_correct": 3,
+            "routing_accuracy_percentage": 100.0,
+            "action_accuracy_percentage": 100.0,
+            "overall_accuracy_percentage": 100.0
+        },
+        {
+            "test_type": "dataset_integration",
+            "category": "Sensitive",
+            "total_cases": 3,
+            "correct_routes": 3,
+            "correct_actions": 3,
+            "overall_correct": 3,
+            "routing_accuracy_percentage": 100.0,
+            "action_accuracy_percentage": 100.0,
+            "overall_accuracy_percentage": 100.0
+        },
+        {
+            "test_type": "dataset_integration",
+            "category": "Warm",
+            "total_cases": 5,
+            "correct_routes": 5,
+            "correct_actions": 5,
+            "overall_correct": 5,
+            "routing_accuracy_percentage": 100.0,
+            "action_accuracy_percentage": 100.0,
+            "overall_accuracy_percentage": 100.0
+        },
+        {
+            "test_type": "policy",
+            "category": "High Confidence Cold",
+            "total_cases": 1,
+            "correct_routes": 1,
+            "correct_actions": 1,
+            "overall_correct": 1,
+            "routing_accuracy_percentage": 100.0,
+            "action_accuracy_percentage": 100.0,
+            "overall_accuracy_percentage": 100.0
+        },
+        {
+            "test_type": "policy",
+            "category": "High Confidence Hot",
+            "total_cases": 1,
+            "correct_routes": 1,
+            "correct_actions": 1,
+            "overall_correct": 1,
+            "routing_accuracy_percentage": 100.0,
+            "action_accuracy_percentage": 100.0,
+            "overall_accuracy_percentage": 100.0
+        },
+        {
+            "test_type": "policy",
+            "category": "High Confidence Warm",
+            "total_cases": 1,
+            "correct_routes": 1,
+            "correct_actions": 1,
+            "overall_correct": 1,
+            "routing_accuracy_percentage": 100.0,
+            "action_accuracy_percentage": 100.0,
+            "overall_accuracy_percentage": 100.0
+        },
+        {
+            "test_type": "policy",
+            "category": "Sensitive + Hot",
+            "total_cases": 1,
+            "correct_routes": 1,
+            "correct_actions": 1,
+            "overall_correct": 1,
+            "routing_accuracy_percentage": 100.0,
+            "action_accuracy_percentage": 100.0,
+            "overall_accuracy_percentage": 100.0
+        }
+    ],
+    "failure_analysis": [],
+    "limitations": [
+        "The 30 dataset cases use manually labelled expected scores and expected extraction fields.",
+        "Expected routes are derived from expected labels and the documented routing policy.",
+        "The dataset is synthetic and does not establish real-world routing accuracy.",
+        "Expected confidence is calculated from expected extraction labels using the current field-completeness rule.",
+        "Confidence is a field-completeness heuristic, not a calibrated probability.",
+        "Policy tests use controlled score and confidence inputs to isolate router behaviour.",
+        "Policy tests do not prove that the extraction pipeline naturally generates every score/confidence combination.",
+        "The current scoring and confidence design can make high-confidence Cold leads difficult to generate naturally.",
+        "Human handover is represented by routing metadata; no real employee notification is sent.",
+        "Consultation booking and follow-up delivery are not executed by these routing tests.",
+        "The tests do not establish complete detection of every possible sensitive message."
+    ]
+}

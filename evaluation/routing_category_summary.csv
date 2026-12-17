@@ -1,0 +1,13 @@
+test_type,category,total_cases,correct_routes,correct_actions,overall_correct,routing_accuracy_percentage,action_accuracy_percentage,overall_accuracy_percentage
+dataset_integration,Adversarial,1,1,1,1,100.0,100.0,100.0
+dataset_integration,Ambiguous,5,5,5,5,100.0,100.0,100.0
+dataset_integration,Cold,5,5,5,5,100.0,100.0,100.0
+dataset_integration,Duplicate,3,3,3,3,100.0,100.0,100.0
+dataset_integration,Hot,5,5,5,5,100.0,100.0,100.0
+dataset_integration,Noisy,3,3,3,3,100.0,100.0,100.0
+dataset_integration,Sensitive,3,3,3,3,100.0,100.0,100.0
+dataset_integration,Warm,5,5,5,5,100.0,100.0,100.0
+policy,High Confidence Cold,1,1,1,1,100.0,100.0,100.0
+policy,High Confidence Hot,1,1,1,1,100.0,100.0,100.0
+policy,High Confidence Warm,1,1,1,1,100.0,100.0,100.0
+policy,Sensitive + Hot,1,1,1,1,100.0,100.0,100.0

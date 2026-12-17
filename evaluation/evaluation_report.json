@@ -1,0 +1,220 @@
+{
+    "evaluation_name": "Prewise Lead Automation",
+    "evaluation_type": "Deterministic rule-based baseline",
+    "generated_at": "2026-12-17T10:26:59.027417+00:00",
+    "model": {
+        "provider": "None",
+        "name": "Deterministic rule-based baseline",
+        "live_llm_evaluation": false
+    },
+    "dataset": {
+        "total_leads": 30,
+        "categories": {
+            "Hot": 5,
+            "Warm": 5,
+            "Cold": 5,
+            "Ambiguous": 5,
+            "Duplicate": 3,
+            "Sensitive": 3,
+            "Noisy": 3,
+            "Adversarial": 1
+        }
+    },
+    "classification_metrics": {
+        "accuracy": 0.9333,
+        "accuracy_percentage": 93.33,
+        "hot_precision": 0.9091,
+        "hot_recall": 1.0,
+        "hot_f1_score": 0.9524,
+        "macro_precision": 0.9419,
+        "macro_recall": 0.9259,
+        "macro_f1_score": 0.928,
+        "weighted_precision": 0.9391,
+        "weighted_recall": 0.9333,
+        "weighted_f1_score": 0.9307,
+        "classification_report": {
+            "Hot": {
+                "precision": 0.9090909090909091,
+                "recall": 1.0,
+                "f1-score": 0.9523809523809523,
+                "support": 10.0
+            },
+            "Warm": {
+                "precision": 1.0,
+                "recall": 0.7777777777777778,
+                "f1-score": 0.875,
+                "support": 9.0
+            },
+            "Cold": {
+                "precision": 0.9166666666666666,
+                "recall": 1.0,
+                "f1-score": 0.9565217391304348,
+                "support": 11.0
+            },
+            "accuracy": 0.9333333333333333,
+            "macro avg": {
+                "precision": 0.9419191919191919,
+                "recall": 0.9259259259259259,
+                "f1-score": 0.9279675638371291,
+                "support": 30.0
+            },
+            "weighted avg": {
+                "precision": 0.939141414141414,
+                "recall": 0.9333333333333333,
+                "f1-score": 0.9306849551414769,
+                "support": 30.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                10,
+                0,
+                0
+            ],
+            [
+                1,
+                7,
+                1
+            ],
+            [
+                0,
+                0,
+                11
+            ]
+        ]
+    },
+    "extraction_metrics": {
+        "total_leads": 30,
+        "total_fields_evaluated": 150,
+        "correct_field_values": 150,
+        "incorrect_field_values": 0,
+        "field_value_accuracy": 1.0,
+        "field_value_accuracy_percentage": 100.0,
+        "exact_match_leads": 30,
+        "exact_match_accuracy": 1.0,
+        "exact_match_accuracy_percentage": 100.0,
+        "expected_present_fields": 61,
+        "predicted_present_fields": 61,
+        "field_metrics": {
+            "requirement": {
+                "correct": 30,
+                "incorrect": 0,
+                "total": 30,
+                "accuracy": 1.0,
+                "accuracy_percentage": 100.0,
+                "expected_present": 21,
+                "predicted_present": 21,
+                "true_positives": 21,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "incorrect_values": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "has_positive_examples": true
+            },
+            "budget": {
+                "correct": 30,
+                "incorrect": 0,
+                "total": 30,
+                "accuracy": 1.0,
+                "accuracy_percentage": 100.0,
+                "expected_present": 15,
+                "predicted_present": 15,
+                "true_positives": 15,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "incorrect_values": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "has_positive_examples": true
+            },
+            "timeline": {
+                "correct": 30,
+                "incorrect": 0,
+                "total": 30,
+                "accuracy": 1.0,
+                "accuracy_percentage": 100.0,
+                "expected_present": 13,
+                "predicted_present": 13,
+                "true_positives": 13,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "incorrect_values": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "has_positive_examples": true
+            },
+            "decision_maker": {
+                "correct": 30,
+                "incorrect": 0,
+                "total": 30,
+                "accuracy": 1.0,
+                "accuracy_percentage": 100.0,
+                "expected_present": 12,
+                "predicted_present": 12,
+                "true_positives": 12,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "incorrect_values": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "has_positive_examples": true
+            },
+            "location": {
+                "correct": 30,
+                "incorrect": 0,
+                "total": 30,
+                "accuracy": 1.0,
+                "accuracy_percentage": 100.0,
+                "expected_present": 0,
+                "predicted_present": 0,
+                "true_positives": 0,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "incorrect_values": 0,
+                "precision": 0,
+                "recall": 0,
+                "f1_score": 0,
+                "has_positive_examples": false
+            }
+        },
+        "interpretation": "Field-value accuracy includes correct null matches. Exact-match accuracy requires all five fields to match for an individual lead."
+    },
+    "workflow_metrics": {
+        "total_leads": 30,
+        "correct_classifications": 28,
+        "incorrect_classifications": 2,
+        "average_processing_time_ms": 0.371,
+        "average_extraction_completeness": 0.4067,
+        "route_distribution": {
+            "Human Review": 21,
+            "Qualified": 9
+        },
+        "duplicate_evaluation": {
+            "correct": 30,
+            "total": 30,
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "true_positives": 3,
+            "false_positives": 0,
+            "false_negatives": 0
+        }
+    },
+    "limitations": [
+        "This report evaluates the deterministic rule-based baseline.",
+        "It does not represent live LLM extraction performance.",
+        "Extraction completeness measures populated fields, not extraction accuracy.",
+        "Expected extraction values are manually labelled synthetic ground truth.",
+        "The dataset contains no positive location examples, so location extraction capability is not established.",
+        "Processing time measures local workflow execution, not external API latency.",
+        "Duplicate evaluation uses repeated email addresses in this synthetic dataset.",
+        "This script does not measure real follow-up delivery or meeting bookings.",
+        "API cost is not measured by this offline evaluation.",
+        "The small synthetic dataset does not establish production performance."
+    ]
+}

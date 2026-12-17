@@ -1,0 +1,4 @@
+,Predicted Hot,Predicted Warm,Predicted Cold
+Actual Hot,10,0,0
+Actual Warm,1,7,1
+Actual Cold,0,0,11

@@ -1,0 +1,60 @@
+PREWISE ROUTING EVALUATION REPORT
+==================================================
+
+Generated: 2026-12-17T10:32:03.131327+00:00
+
+OVERALL RESULTS
+-----------------------------------
+Total cases: 34
+Correct routes: 34
+Correct actions: 34
+Overall correct: 34
+Overall accuracy: 100.00%
+
+30-LEAD END-TO-END DATASET RESULTS
+----------------------------------------
+Total: 30
+Correct routes: 30
+Correct actions: 30
+Overall correct: 30
+Accuracy: 100.00%
+
+INDEPENDENT ROUTER POLICY RESULTS
+----------------------------------------
+Total: 4
+Correct: 4
+Accuracy: 100.00%
+
+CATEGORY SUMMARY
+-----------------------------------
+          test_type             category  total_cases  correct_routes  correct_actions  overall_correct  routing_accuracy_percentage  action_accuracy_percentage  overall_accuracy_percentage
+dataset_integration          Adversarial            1               1                1                1                        100.0                       100.0                        100.0
+dataset_integration            Ambiguous            5               5                5                5                        100.0                       100.0                        100.0
+dataset_integration                 Cold            5               5                5                5                        100.0                       100.0                        100.0
+dataset_integration            Duplicate            3               3                3                3                        100.0                       100.0                        100.0
+dataset_integration                  Hot            5               5                5                5                        100.0                       100.0                        100.0
+dataset_integration                Noisy            3               3                3                3                        100.0                       100.0                        100.0
+dataset_integration            Sensitive            3               3                3                3                        100.0                       100.0                        100.0
+dataset_integration                 Warm            5               5                5                5                        100.0                       100.0                        100.0
+             policy High Confidence Cold            1               1                1                1                        100.0                       100.0                        100.0
+             policy  High Confidence Hot            1               1                1                1                        100.0                       100.0                        100.0
+             policy High Confidence Warm            1               1                1                1                        100.0                       100.0                        100.0
+             policy      Sensitive + Hot            1               1                1                1                        100.0                       100.0                        100.0
+
+FAILURE ANALYSIS
+-----------------------------------
+No routing or action failures.
+
+
+LIMITATIONS
+- The 30 dataset cases use manually labelled expected scores and expected extraction fields.
+- Expected routes are derived from expected labels and the documented routing policy.
+- The dataset is synthetic and does not establish real-world routing accuracy.
+- Expected confidence is calculated from expected extraction labels using the current field-completeness rule.
+- Confidence is a field-completeness heuristic, not a calibrated probability.
+- Policy tests use controlled score and confidence inputs to isolate router behaviour.
+- Policy tests do not prove that the extraction pipeline naturally generates every score/confidence combination.
+- The current scoring and confidence design can make high-confidence Cold leads difficult to generate naturally.
+- Human handover is represented by routing metadata; no real employee notification is sent.
+- Consultation booking and follow-up delivery are not executed by these routing tests.
+- The tests do not establish complete detection of every possible sensitive message.
