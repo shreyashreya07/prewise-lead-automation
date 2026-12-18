@@ -589,3 +589,7 @@ The implementation combines AI-assisted extraction with deterministic business r
 **Project:** Prewise Digital – Agentic AI Lead Automation
 **Role:** AI Engineer Evaluation Project
 **Primary technologies:** Python, FastAPI, Pydantic, SQLAlchemy, SQLite, OpenAI API, Pytest
+
+## 14. Demo Video
+
+[Watch Project Demo] https://drive.google.com/file/d/15pOo1NPA1NQrWTBuHsC3Sv71OcOwlOEi/view?usp=sharing
