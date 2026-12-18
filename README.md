@@ -600,6 +600,11 @@ The implementation combines AI-assisted extraction with deterministic business r
 **Role:** AI Engineer Evaluation Project
 **Primary technologies:** Python, FastAPI, Pydantic, SQLAlchemy, SQLite, OpenAI API, Pytest
 
-## 15. Demo Video
+## 15. Live Deployment
+
+**Application URL:** https://prewise-lead-automation-5d9x.onrender.com
+**API Documentation (Swagger UI):** https://prewise-lead-automation-5d9x.onrender.com/docs
+
+## 16. Demo Video
 
 [Watch Project Demo] https://drive.google.com/file/d/15pOo1NPA1NQrWTBuHsC3Sv71OcOwlOEi/view?usp=sharing
