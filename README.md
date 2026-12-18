@@ -24,7 +24,17 @@ This project provides a common workflow to:
 10. Maintain activity history and enforce opt-out rules.
 11. Evaluate the workflow using labelled synthetic lead data.
 
-## 2. Key Features
+## 2. Assumptions and Design Decisions
+
+- Instagram and website submissions are represented using sample webhook payloads.
+- Customer messages are treated as untrusted input.
+- Lead scores are calculated using deterministic business rules.
+- Confidence is based on the completeness of qualification fields.
+- Low-confidence or sensitive cases are routed for human review.
+- Synthetic labelled data is used for offline evaluation.
+- External email delivery and calendar booking are outside the current prototype scope.
+
+## 3. Key Features
 
 ### Lead Capture and Normalization
 
@@ -148,7 +158,7 @@ A total HTTP request-body size limit has not yet been implemented.
 
 ---
 
-## 3. Technology Stack
+## 4. Technology Stack
 
 | Area | Technology |
 |---|---|
@@ -165,7 +175,7 @@ A total HTTP request-body size limit has not yet been implemented.
 
 ---
 
-## 4. Project Structure
+## 5. Project Structure
 
 ```text
 prewise_lead_automation/
@@ -264,7 +274,7 @@ The project structure lists the main tracked source and documentation files. Loc
 
 ---
 
-## 5. Setup and Installation
+## 6. Setup and Installation
 
 ### Prerequisites
 
@@ -276,7 +286,7 @@ The project structure lists the main tracked source and documentation files. Loc
 
 ```bash
 git clone https://github.com/shreyashreya07/prewise-lead-automation.git
-cd prewise_lead_automation
+cd prewise-lead-automation
 ```
 
 Replace the placeholder with the actual repository URL after publishing the project.
@@ -331,7 +341,7 @@ Use Swagger UI to inspect the registered endpoints and submit test payloads.
 
 ---
 
-## 6. Workflow
+## 7. Workflow
 
 The application follows this general processing sequence:
 
@@ -378,7 +388,7 @@ The workflow and supporting explanation are available in `docs/workflow.md`.
 
 ---
 
-## 7. Evaluation
+## 8. Evaluation
 
 The project includes 30 labelled synthetic leads in `data/synthetic_leads.json`.
 
@@ -449,7 +459,7 @@ The routing evaluation includes isolated policy tests in addition to the synthet
 
 ---
 
-## 8. Automated Testing
+## 9. Automated Testing
 
 The project uses Pytest to test its main workflow components.
 
@@ -482,7 +492,7 @@ Latest verified result:
 
 ---
 
-## 9. Prompt Management and Versioning
+## 10. Prompt Management and Versioning
 
 The project maintains versioned extraction prompts:
 
@@ -510,7 +520,7 @@ The prompt comparison is qualitative. A live A/B benchmark between multiple prom
 
 ---
 
-## 10. Reliability and Safety Considerations
+## 11. Reliability and Safety Considerations
 
 The prototype includes:
 
@@ -533,7 +543,7 @@ These safeguards are implemented at prototype level and require further producti
 
 ---
 
-## 11. Current Limitations and Future Improvements
+## 12. Current Limitations and Future Improvements
 
 This project is a working prototype, not a fully deployed production lead-management platform.
 
@@ -565,7 +575,7 @@ Potential future improvements:
 
 ---
 
-## 12. Project Documentation
+## 13. Project Documentation
 
 Additional project documentation:
 
@@ -580,7 +590,7 @@ Additional project documentation:
 
 ---
 
-## 13. Project Objective
+## 14. Project Objective
 
 The objective of this project is to demonstrate how an AI-assisted workflow can organize incoming leads, extract useful qualification information, apply consistent scoring rules, identify cases requiring human review, and maintain reliable processing records.
 
@@ -590,6 +600,6 @@ The implementation combines AI-assisted extraction with deterministic business r
 **Role:** AI Engineer Evaluation Project
 **Primary technologies:** Python, FastAPI, Pydantic, SQLAlchemy, SQLite, OpenAI API, Pytest
 
-## 14. Demo Video
+## 15. Demo Video
 
 [Watch Project Demo] https://drive.google.com/file/d/15pOo1NPA1NQrWTBuHsC3Sv71OcOwlOEi/view?usp=sharing
